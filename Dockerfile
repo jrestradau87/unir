@@ -2,6 +2,8 @@
 FROM node:18
 #Se crea el directorio de la aplicacion dentro del contenedor
 WORKDIR /app
+#Comando para copiar el archivo que contiene las dependencias 
+COPY package*.json ./
 #Instruccion para copiar las dependencias de node en el directorio de la app
 RUN npm install
 # copiar el codigo
