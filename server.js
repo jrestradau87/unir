@@ -11,7 +11,7 @@ app.use(express.json());
 
 // PostgreSQL
 const pool = new Pool({
-  host: process.env.DB_HOST || '34.228.15.127',
+  host: process.env.DB_HOST || '98.93.244.101',
   port: process.env.DB_PORT || 5432,
   database: process.env.DB_NAME || 'fintech_db',
   user: process.env.DB_USER || 'fintech_user',
